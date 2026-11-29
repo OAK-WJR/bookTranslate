@@ -1,6 +1,6 @@
 # bookTranslate
 
-Turns kindergarten picture-book slideshows into page-by-page translations, so that parents who are still learning English can read the same books as their children.
+Turns kindergarten picture-book slideshows into page-by-page translations for young English learners.
 
 I wrote these scripts in February–April 2023 and cleaned them up for publication in October 2026 (see [History](#history)).
 
